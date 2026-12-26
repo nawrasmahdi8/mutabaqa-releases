@@ -1,9 +1,9 @@
 {
-  "tag_name": "field-v2.27.0",
-  "version_name": "2.27.0",
-  "version_code": 59,
-  "asset_name": "Mutabaqa-Field-v2.27.0.exe",
-  "download_url": "https://github.com/nawrasmahdi8/mutabaqa-releases/releases/download/field-v2.27.0/Mutabaqa-Field-v2.27.0.exe",
-  "size_bytes": 64518544,
-  "notes": "<!-- versionCode: 59 -->\n## المطابقة الميدانية (شركة النواجل Al-Nawagel) — v2.27.0\n\n- **Mutabaqa-Field-v2.27.0.exe:** نسخة GPS وإدارة الموظفين وخطوط السير والمزامنة السحابية الفورية (Firebase Firestore) مع تطبيق الأندرويد."
+  "tag_name": "field-v2.28.0",
+  "version_name": "2.28.0",
+  "version_code": 60,
+  "asset_name": "Mutabaqa-Field-v2.28.0.exe",
+  "download_url": "https://github.com/nawrasmahdi8/mutabaqa-releases/releases/download/field-v2.28.0/Mutabaqa-Field-v2.28.0.exe",
+  "size_bytes": 64520147,
+  "notes": "<!-- versionCode: 60 -->\n## المطابقة الميدانية (شركة النواجل Al-Nawagel) — v2.28.0\n\n- **Mutabaqa-Field-v2.28.0.exe:** نسخة GPS وإدارة الموظفين وخطوط السير والمزامنة السحابية الفورية (Firebase Firestore) مع تطبيق الأندرويد."
 }
