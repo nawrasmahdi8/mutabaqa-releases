@@ -1,9 +1,9 @@
 {
-  "tag_name": "desktop-v2.23.2",
-  "version_name": "2.23.2",
-  "version_code": 55,
-  "asset_name": "Mutabaqa-Desktop-v2.23.2.exe",
-  "download_url": "https://github.com/nawrasmahdi8/mutabaqa-releases/releases/download/desktop-v2.23.2/Mutabaqa-Desktop-v2.23.2.exe",
-  "size_bytes": 64474688,
-  "notes": "<!-- versionCode: 55 -->\n## منظومة المطابقة (النواجل Al-Nawagel) — Desktop v2.23.2\n\n- **برنامج الحاسوب (Mutabaqa-Desktop-v2.23.2.exe):** يعمل على Windows 10/11 أوفلاين بقاعدة بيانات مشفّرة AES-256، تحديث تلقائي مباشر، استعادة نسخة احتياطية، مزامنة ذكية، وخط سير واحد يومياً لكل موظف."
+  "tag_name": "desktop-v2.24.0",
+  "version_name": "2.24.0",
+  "version_code": 56,
+  "asset_name": "Mutabaqa-Desktop-v2.24.0.exe",
+  "download_url": "https://github.com/nawrasmahdi8/mutabaqa-releases/releases/download/desktop-v2.24.0/Mutabaqa-Desktop-v2.24.0.exe",
+  "size_bytes": 64480612,
+  "notes": "<!-- versionCode: 56 -->\n## منظومة المطابقة (النواجل Al-Nawagel) — Desktop v2.24.0\n\n- **برنامج الحاسوب (Mutabaqa-Desktop-v2.24.0.exe):** يعمل على Windows 10/11 أوفلاين بقاعدة بيانات مشفّرة AES-256، تحديث تلقائي مباشر، استعادة نسخة احتياطية، مزامنة ذكية، وخط سير واحد يومياً لكل موظف."
 }
