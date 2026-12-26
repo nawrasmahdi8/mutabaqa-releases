@@ -1,9 +1,9 @@
 {
-  "tag_name": "accounting-v2.25.0",
-  "version_name": "2.25.0",
-  "version_code": 57,
-  "asset_name": "Mutabaqa-Accounting-v2.25.0.exe",
-  "download_url": "https://github.com/nawrasmahdi8/mutabaqa-releases/releases/download/accounting-v2.25.0/Mutabaqa-Accounting-v2.25.0.exe",
-  "size_bytes": 64487343,
-  "notes": "<!-- versionCode: 57 -->\n## المطابقة الحسابية (شركة النواجل Al-Nawagel) — v2.25.0\n\n- **Mutabaqa-Accounting-v2.25.0.exe:** نسخة التدقيق التفاعلي ودمج كشوفات النواجل (PDF × Excel) والمطابقة الحسابية المحلية المشفّرة AES-256 (جاهزة لوحدة الذكاء الاصطناعي)."
+  "tag_name": "accounting-v2.26.0",
+  "version_name": "2.26.0",
+  "version_code": 58,
+  "asset_name": "Mutabaqa-Accounting-v2.26.0.exe",
+  "download_url": "https://github.com/nawrasmahdi8/mutabaqa-releases/releases/download/accounting-v2.26.0/Mutabaqa-Accounting-v2.26.0.exe",
+  "size_bytes": 64490358,
+  "notes": "<!-- versionCode: 58 -->\n## المطابقة الحسابية (شركة النواجل Al-Nawagel) — v2.26.0\n\n- **Mutabaqa-Accounting-v2.26.0.exe:** نسخة التدقيق التفاعلي ودمج كشوفات النواجل (PDF × Excel) والمطابقة الحسابية المحلية المشفّرة AES-256 (جاهزة لوحدة الذكاء الاصطناعي)."
 }
