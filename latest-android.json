@@ -1,9 +1,10 @@
 {
-  "tag_name": "android-v2.21.0",
-  "version_name": "2.21.0",
-  "version_code": 42,
-  "asset_name": "Mutabaqa-Android-v2.21.0.apk",
-  "download_url": "https://github.com/nawrasmahdi8/mutabaqa-releases/releases/download/android-v2.21.0/Mutabaqa-Android-v2.21.0.apk",
-  "size_bytes": 24283179,
-  "notes": "<!-- versionCode: 42 -->\n## منظومة المطابقة (النواجل Al-Nawagel) — Android v2.21.0\n\n- **تطبيق الأندرويد (Mutabaqa-Android-v2.21.0.apk):** قاعدة بيانات مشفّرة SQLCipher، مزامنة سحابية ومحلية، خط سير دائم، تحديث تلقائي مباشر بدون حدود API، وخرائط أوفلاين.\n"
+  "tag_name": "android-v2.22.0",
+  "version_name": "2.22.0",
+  "version_code": 43,
+  "asset_name": "Mutabaqa-Android-v2.22.0.apk",
+  "download_url": "https://github.com/nawrasmahdi8/mutabaqa-releases/releases/download/android-v2.22.0/Mutabaqa-Android-v2.22.0.apk",
+  "size_bytes": 24299563,
+  "sha256": "39d5cd672e4f71f5bf3e50e8309db8ad97241a45aa214c8dd64b860d4a406b1a",
+  "notes": "<!-- versionCode: 43 -->\n<!-- sha256: 39d5cd672e4f71f5bf3e50e8309db8ad97241a45aa214c8dd64b860d4a406b1a -->\n## منظومة المطابقة (النواجل Al-Nawagel) — Android v2.22.0\n\n- **تطبيق الأندرويد (Mutabaqa-Android-v2.22.0.apk):** قاعدة بيانات مشفّرة SQLCipher، مزامنة سحابية ومحلية، خط سير دائم، تحديث تلقائي مباشر بدون حدود API، وخرائط أوفلاين.\n- **SHA-256:** `39d5cd672e4f71f5bf3e50e8309db8ad97241a45aa214c8dd64b860d4a406b1a`\n"
 }
