@@ -1,10 +1,10 @@
 {
-  "tag_name": "field-v2.34.0",
-  "version_name": "2.34.0",
-  "version_code": 66,
-  "asset_name": "Mutabaqa-Field-v2.34.0.exe",
-  "download_url": "https://github.com/nawrasmahdi8/mutabaqa-releases/releases/download/field-v2.34.0/Mutabaqa-Field-v2.34.0.exe",
-  "size_bytes": 64645768,
-  "sha256": "5507af621429f0cb7c309f1f5925ebb2a8b3ea98ab9dfb29a529aeedc8bbf1a6",
-  "notes": "<!-- versionCode: 66 -->\n<!-- sha256: 5507af621429f0cb7c309f1f5925ebb2a8b3ea98ab9dfb29a529aeedc8bbf1a6 -->\n## المطابقة الميدانية (شركة النواجل Al-Nawagel) — v2.34.0\n\n- **Mutabaqa-Field-v2.34.0.exe:** نسخة GPS وإدارة الموظفين وخطوط السير والمزامنة السحابية الفورية (Firebase Firestore) مع تطبيق الأندرويد.\n- **SHA-256:** `5507af621429f0cb7c309f1f5925ebb2a8b3ea98ab9dfb29a529aeedc8bbf1a6`"
+  "tag_name": "field-v2.35.0",
+  "version_name": "2.35.0",
+  "version_code": 67,
+  "asset_name": "Mutabaqa-Field-v2.35.0.exe",
+  "download_url": "https://github.com/nawrasmahdi8/mutabaqa-releases/releases/download/field-v2.35.0/Mutabaqa-Field-v2.35.0.exe",
+  "size_bytes": 64654861,
+  "sha256": "c788a54f997120b4e64f369db228c6604594af92fbbffdd3ce227d8a97ede641",
+  "notes": "<!-- versionCode: 67 -->\n<!-- sha256: c788a54f997120b4e64f369db228c6604594af92fbbffdd3ce227d8a97ede641 -->\n## المطابقة الميدانية (شركة النواجل Al-Nawagel) — v2.35.0\n\n- **Mutabaqa-Field-v2.35.0.exe:** نسخة GPS وإدارة الموظفين وخطوط السير والمزامنة السحابية الفورية (Firebase Firestore) مع تطبيق الأندرويد.\n- **SHA-256:** `c788a54f997120b4e64f369db228c6604594af92fbbffdd3ce227d8a97ede641`"
 }
